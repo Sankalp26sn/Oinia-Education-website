@@ -1,0 +1,192 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+.navbar{
+    background: #f7f7f7;
+    padding: 15px 0;
+}
+
+.nav-container{
+    width: 90%;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.logo{
+    display: flex;
+    align-items: center;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.logo-icon{
+    margin-right: 8px;
+}
+
+.menu a{
+    margin: 0 15px;
+    text-decoration: none;
+    font-size: 18px;
+    color: #333;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+.menu a:hover{
+    color: #c9a400;
+}
+
+.menu a.active{
+    color: #c9a400;
+}
+
+.nav-right{
+    display: flex;
+    align-items: center;
+}
+
+.nav-right .login{
+    margin-right: 15px;
+    font-size: 18px;
+    text-decoration: none;
+    color: #333;
+}
+
+.search{
+    cursor: pointer;
+}
+
+.hero{
+    position: relative;
+    height: 90vh;
+    background: url(education.jpg)center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    text-align: center;
+}
+
+.hero-overlay{
+    position: absolute;
+    inset: 0;
+    background: rgb(52,20,150,0.85);
+}
+
+.hero-content{
+    position: relative;
+    color: #fff;
+    max-width: 800px;
+    margin: auto;
+}
+
+/* =========================================
+   START NOW SECTION – FINAL REQUIRED CHANGES
+========================================= */
+
+.start-section {
+    padding: 90px 8%;
+    background: #f9f9f9;
+}
+
+/* heading */
+.start-heading {
+    margin-bottom: 60px;
+}
+
+.start-heading span {
+    color: #c9a400;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.start-heading h2 {
+    font-size: 36px;
+    margin-top: 8px;
+    color: #111;
+}
+
+/* cards layout */
+.start-cards {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    align-items: flex-start;
+}
+
+/* ALL CARDS SAME */
+.card {
+    width: 230px;
+    background: #c9a400;              /* 🔥 all yellow */
+    padding: 32px 22px;
+    border-radius: 6px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+/* ICON – SAME SIZE */
+.card .icon {
+    margin-bottom: 18px;
+}
+
+.card .icon i {
+    font-size: 32px;                  /* 🔥 same icon size */
+    color: #111;
+}
+
+/* TEXT – SAME SIZE */
+.card h3 {
+    font-size: 16px;                  /* 🔥 same text size */
+    line-height: 1.4;
+    margin-bottom: 18px;
+    color: #111;
+}
+
+/* READ MORE – ALWAYS BELOW */
+.card a {
+    display: inline-block;            /* 🔥 neeche rahe */
+    margin-top: 12px;
+    font-size: 14px;
+    font-weight: 500;
+    color: #111;
+    text-decoration: none;
+    border-bottom: 2px solid #111;
+}
+
+/* HOVER EFFECT – WHITE */
+.card:hover {
+    background: #fff;                 /* 🔥 white hover */
+}
+.small-title{
+    font-size: 24px;
+    font-weight: 600;
+    color: #c9a400;
+    margin-bottom: 8px;
+}
+
+.hero-content h1{
+    font-size: 60px;
+    margin: 20px 0 30px;
+    line-height: 1.2;
+}
+
+.btn{
+    display: inline-block;
+    padding: 12px 28px;
+    border: 2px solid #f5d000;
+    color: #f5d000;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover{
+    background: #f5d000;
+    color: #000;
+}
+
