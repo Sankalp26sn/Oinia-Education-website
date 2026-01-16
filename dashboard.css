@@ -1,0 +1,95 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Segoe UI", sans-serif;
+}
+
+/* HEADER */
+.dash-header{
+    height:65px;
+    background:#0b2c5d;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 30px;
+}
+
+.logo{
+    color:#ffffff;
+    font-size:22px;
+    font-weight:bold;
+}
+
+.logout-btn{
+    background:#ffffff;
+    color:#0b2c5d;
+    padding:8px 18px;
+    border-radius:20px;
+    text-decoration:none;
+    font-weight:600;
+}
+
+/* LAYOUT */
+.dashboard-layout{
+    display:flex;
+    min-height:calc(100vh - 65px);
+    background:#f4f7fb;
+}
+
+/* SIDEBAR */
+.sidebar{
+    width:220px;
+    background:#1e5aa8;
+    padding:25px;
+}
+
+.sidebar a{
+    display:block;
+    color:#ffffff;
+    text-decoration:none;
+    margin-bottom:18px;
+    font-size:15px;
+}
+
+.sidebar a:hover{
+    text-decoration:underline;
+}
+
+/* MAIN */
+.main{
+    flex:1;
+    padding:40px;
+}
+
+.main h1{
+    color:#0b2c5d;
+    margin-bottom:25px;
+}
+
+/* CONTENT BLOCK */
+.block{
+    margin-bottom:40px;
+}
+
+.block h2{
+    color:#1e5aa8;
+    margin-bottom:10px;
+}
+
+/* TABLE */
+table{
+    width:100%;
+    background:#ffffff;
+    border-collapse:collapse;
+}
+
+th, td{
+    padding:12px;
+    border:1px solid #ddd;
+}
+
+th{
+    background:#eaf0ff;
+    color:#0b2c5d;
+}

@@ -1,0 +1,196 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:"Segoe UI", sans-serif;
+}
+
+body{
+  background:#f4f6fb;
+}
+
+/* HEADER */
+header{
+  background:#1f3c88;
+  padding:15px 60px;
+}
+
+.navbar{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+
+.logo{
+  color:#fff;
+  font-size:24px;
+  font-weight:700;
+}
+
+nav ul{
+  list-style:none;
+  display:flex;
+  gap:25px;
+}
+
+nav ul li a{
+  color:#fff;
+  text-decoration:none;
+}
+
+.login-btn{
+  background:#fff;
+  color:#1f3c88;
+  padding:8px 18px;
+  border-radius:20px;
+  font-weight:600;
+}
+
+/* HERO */
+.hero{
+  height:65vh;
+  background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+  url("hero.jpg") center/cover no-repeat;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  color:#fff;
+  text-align:center;
+}
+
+/* ABOUT */
+.about-ksg{
+  padding:70px 80px;
+}
+
+.about-container{
+  display:flex;
+  gap:50px;
+}
+
+.founder-box{
+  width:280px;
+  text-align:center;
+}
+
+.founder-box img{
+  width:100%;
+  border-radius:14px;
+  border:3px solid #1f3c88;
+}
+
+.content-boxes{
+  flex:1;
+  display:flex;
+  flex-direction:column;
+  gap:25px;
+}
+
+.info-box{
+  background:#fff;
+  padding:30px;
+  border-radius:14px;
+  box-shadow:0 10px 30px rgba(0,0,0,.08);
+}
+
+.highlight-box{
+  border-left:5px solid #1f3c88;
+  background:linear-gradient(135deg,#fff,#f0f4ff);
+}
+
+/* MVV */
+.mvv{
+  padding:70px 80px;
+  background:#fff;
+}
+
+.section-title{
+  text-align:center;
+  font-size:30px;
+  margin-bottom:40px;
+}
+
+.mvv-container{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:30px;
+}
+
+.mvv-card{
+  background:#f4f6fb;
+  padding:35px;
+  text-align:center;
+  border-radius:16px;
+  transition:.3s;
+}
+
+.mvv-card i{
+  font-size:40px;
+  color:#1f3c88;
+  margin-bottom:15px;
+}
+
+.mvv-card:hover{
+  transform:translateY(-10px);
+  box-shadow:0 15px 35px rgba(0,0,0,.15);
+}
+
+/* RESULTS */
+.results{
+  padding:70px 80px;
+}
+
+.results-container{
+  display:flex;
+  justify-content:center;
+  gap:30px;
+}
+
+.result-card{
+  background:#fff;
+  padding:40px;
+  width:200px;
+  text-align:center;
+  border-radius:14px;
+  transition:.3s;
+  box-shadow:0 10px 25px rgba(0,0,0,.1);
+}
+
+.result-card:hover{
+  transform:scale(1.05);
+  background:#1f3c88;
+  color:#fff;
+}
+
+/* CONTACT */
+.contact{
+  background:#fff;
+  padding:60px;
+}
+
+.contact-box{
+  text-align:center;
+  font-size:18px;
+  line-height:2;
+}
+
+/* FOOTER */
+footer{
+  background:#1f3c88;
+  color:#fff;
+  text-align:center;
+  padding:20px;
+}
+
+/* RESPONSIVE */
+@media(max-width:900px){
+  .about-container,
+  .results-container{
+    flex-direction:column;
+    align-items:center;
+  }
+
+  .mvv-container{
+    grid-template-columns:1fr;
+  }
+}

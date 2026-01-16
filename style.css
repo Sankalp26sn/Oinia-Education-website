@@ -40,11 +40,11 @@
 }
 
 .menu a:hover{
-    color: #c9a400;
+    color: #f5d000;
 }
 
 .menu a.active{
-    color: #c9a400;
+    color: #f5d000;
 }
 
 .nav-right{
@@ -100,8 +100,8 @@
 }
 
 .start-heading span {
-    color: #c9a400;
-    font-size: 18px;
+    color: #f5d000;
+    font-size: 35px;
     font-weight: 600;
 }
 
@@ -122,7 +122,7 @@
 /* ALL CARDS SAME */
 .card {
     width: 230px;
-    background: #c9a400;              /* 🔥 all yellow */
+    background: #f5d000;              /* 🔥 all yellow */
     padding: 32px 22px;
     border-radius: 6px;
     text-align: center;
@@ -165,7 +165,7 @@
 .small-title{
     font-size: 24px;
     font-weight: 600;
-    color: #c9a400;
+    color: #f5d000;
     margin-bottom: 8px;
 }
 
@@ -185,8 +185,349 @@
     transition: 0.3s;
 }
 
-.btn:hover{
-    background: #f5d000;
-    color: #000;
+/* =========================
+   QUALITY SECTION
+========================= */
+
+.quality-section {
+  padding: 100px 8%;
+  background: #f8f8f8;
 }
 
+.quality-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 60px;
+}
+
+/* LEFT CONTENT */
+.quality-content {
+  max-width: 520px;
+}
+
+/* High Quality */
+.qualifying-tag {
+  display: block;
+  font-size: 45px;
+  font-weight: 700;
+  color: #f5d000; /* yellow */
+  margin-bottom: 10px;
+}
+
+/* Main Heading */
+.quality-content h2 {
+  font-size: 40px;
+  font-weight: 800;
+  line-height: 1.2;
+  color: #222;
+  margin-bottom: 20px;
+}
+
+/* Paragraph */
+.quality-content p {
+  font-size: 19px;
+  line-height: 1.7;
+  color: #666;
+  margin-bottom: 30px;
+}
+
+/* Button */
+.quality-btn {
+  display: inline-block;
+  padding: 14px 32px;
+  border: 2px solid #f5d000;
+  color: #f5d000;
+  font-weight: 600;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.quality-btn:hover {
+  background: #f5d000;
+  color: #fff;
+}
+
+/* RIGHT IMAGES */
+.quality-images {
+  position: relative;
+  width: 450px;
+  height: 360px;
+}
+
+.quality-images img {
+  width: 100%;
+  border-radius: 6px;
+  box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+}
+
+/* Top Image */
+.img-top {
+  position: absolute;
+  top: 0;
+  left: -110px;
+  width: 420px;
+  z-index: 2;
+}
+
+/* Bottom Image */
+.img-bottom {
+  position: absolute;
+  top: 250px;
+  left: -300px;
+  width: 380px;
+  z-index: 1;
+}
+
+/* ===== ABOUT SECTION ===== */
+
+.about-section {
+  background: rgb(52,20,150,0.85);; /* purple background */
+  padding: 100px 0;
+}
+
+.about-card {
+  max-width: 1100px;
+  margin: auto;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  padding: 60px;
+  border-radius: 12px;
+}
+
+/* IMAGE */
+.about-image img {
+  width: 480px;
+  height: 350px;
+  border-radius: 10px;
+  display: block;
+}
+
+/* CONTENT */
+.about-content {
+  max-width: 450px;
+}
+
+.about-tag {
+  display: inline-block;
+  font-size: 45px;
+  font-weight: 600;
+  color: #f5d000;
+  margin-bottom: 10px;
+}
+
+.about-content h2 {
+  font-size: 28px;
+  line-height: 1.2;
+  margin-bottom: 20px;
+  color: #111;
+}
+
+.about-content p {
+  font-size: 18px;
+  line-height: 1.7;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+/* BUTTON */
+.about-btn {
+  display: inline-block;
+  padding: 12px 28px;
+  border: 2px solid #f5d000;
+  color: #f5d000;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s ease;
+}
+
+.about-btn:hover {
+  background: #f5d000;
+  color: #fff;
+}
+
+/* ===== Featured Courses Section ===== */
+
+.courses-section {
+  background: #fff;
+  padding: 80px 0;
+}
+
+.courses-container {
+  width: 85%;
+  margin: auto;
+}
+
+.courses-container h2 {
+  text-align: center;
+  font-size: 40px;
+  font-style: bold;
+  margin-bottom: 10px;
+}
+
+.courses-subtitle {
+  text-align: center;
+  color: #777;
+  margin-bottom: 50px;
+}
+
+.course-list {
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.course-row {
+  display: flex;
+  align-items: center;
+}
+
+.course-left {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-width: 180px;
+  font-weight: 600;
+}
+
+.course-left img {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+}
+
+.course-line {
+  flex: 1;
+  height: 2px;
+  background: #f5d000;
+  margin: 0 25px;
+}
+
+/* Button */
+.course-btn {
+  padding: 12px 30px;
+  border-radius: 30px;
+  border: 2px solid #f5d000;
+  text-decoration: none;
+  color: #333;
+  font-weight: 500;
+  transition: 0.3s ease;
+  background: #fff;
+}
+
+/* Default active (first one) */
+.course-btn.active {
+  background: #f5d000;
+  color: #fff;
+}
+
+/* Hover effect */
+.course-btn:hover {
+  background: #f5d000;
+  color: #fff;
+}
+
+/* EVENTS SECTION */
+.events-section {
+  background: rgb(52,20,150,0.85);
+  padding: 80px 0;
+}
+
+.events-container {
+  width: 85%;
+  margin: auto;
+  text-align: center;
+}
+
+.events-header h2 {
+  color: #f5c400;
+  font-size: 36px;
+  font-weight: 700;
+  margin-bottom: 10px;
+}
+
+.events-header p {
+  color: #ddd;
+  max-width: 600px;
+  margin: auto;
+  font-size: 20px;
+}
+
+.events-cards {
+  display: flex;
+  gap: 40px;
+  justify-content: center;
+  margin-top: 50px;
+}
+
+.event-card {
+  background: #fff;
+  width: 420px;
+  border-radius: 4px;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.event-card:hover {
+  transform: translateY(-8px);
+}
+
+.event-image {
+  position: relative;
+}
+
+.event-image img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+}
+
+.event-overlay {
+  position: absolute;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  padding: 15px;
+  font-size: 14px;
+}
+
+.event-overlay p{
+  font-size: 15px;
+  font-weight: bolder;
+  text-align: start;
+}
+
+.event-footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 15px;
+  font-size: 14px;
+}
+
+.event-type {
+  color: #333;
+  font-weight: bolder;
+}
+
+.event-date {
+  color: #f5c400;
+  font-weight: bolder;
+}
+
+.events-btn {
+  display: inline-block;
+  margin-top: 50px;
+  padding: 12px 35px;
+  border: 2px solid #f5c400;
+  color: #f5c400;
+  text-decoration: none;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.events-btn:hover {
+  background: #f5c400;
+  color: #000;
+}
